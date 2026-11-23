@@ -7,13 +7,20 @@ Description: A suite of tools to facilitate 'tidypopgen' analyses with common
     human genomics data sets including HGDP and 1000 Genomes, and to work
     alongside 'dplaceR' for cross-cultural context. Provides sample and
     population metadata lookup, and SNP panel selection for the Axiom Human
-    Origins array.
+    Origins array. Maps population locations to help choose
+    datasets for a given question.
 License: GPL (>= 3)
 URL: https://jasonahodgson.github.io/humangentools/, https://github.com/JasonAHodgson/humangentools
 BugReports: https://github.com/JasonAHodgson/humangentools/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+Imports:
+    ggplot2 (>= 3.4.0),
+    maps,
+    stats,
+    utils
 Suggests:
+    ggrepel,
     knitr,
     rmarkdown,
     testthat (>= 3.0.0)
