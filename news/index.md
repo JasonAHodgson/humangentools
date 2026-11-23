@@ -2,6 +2,18 @@
 
 ## humangentools (development version)
 
+- New
+  [`plot_population_map()`](https://jasonahodgson.github.io/humangentools/reference/plot_population_map.md)
+  maps populations from the bundled datasets, for scoping an analysis
+  and choosing between datasets. Populations are selected by name (code,
+  label or alternative label, or a
+  [`get_pop_info()`](https://jasonahodgson.github.io/humangentools/reference/get_pop_info.md)
+  table), by `region`, or by a longitude/latitude `bbox`; points are
+  coloured by `source_dataset`, sized by `n_samples` and shaped by
+  `temporal`. AADR populations have no `region` label, so use `bbox` to
+  map them. Adds ‘ggplot2’ and ‘maps’ to Imports and ‘ggrepel’ (optional
+  point labels) to Suggests.
+
 - `population_label` now holds exactly one label per population. Where
   source datasets named the same group differently, the other names
   moved to a new `population_alt` column; `get_pop_info(population = )`

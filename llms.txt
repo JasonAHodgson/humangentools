@@ -96,6 +96,8 @@ and its sampling location.
   : Returns a table of information about populations in a given dataset.
 - [`get_sample_information()`](https://jasonahodgson.github.io/humangentools/reference/get_sample_information.md)
   : Gets sample information for a list of sample IDs
+- [`plot_population_map()`](https://jasonahodgson.github.io/humangentools/reference/plot_population_map.md)
+  : Map the locations of populations in the bundled genetic datasets
 
 ## SNP panels
 
